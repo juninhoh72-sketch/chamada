@@ -1,5 +1,5 @@
 const cachePrefix = 'caderno-chamada:' + self.registration.scope + ':';
-const cacheName = cachePrefix + '2.0';
+const cacheName = cachePrefix + '2.1';
 const appFiles = ['./','./index.html','./app.js','./drive.js','./style.css','./app.webmanifest','./icon-192.png','./icon-512.png'];
 
 self.addEventListener('install', event => {
